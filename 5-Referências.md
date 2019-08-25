@@ -15,5 +15,4 @@ https://github.com/react-native-community/react-native-camera#mostly-automatic-i
 https://www.reactnativeschool.com/build-and-validate-forms-with-formik-and-yup/formik-basics
 
 
-Aulas no youtube
 https://www.youtube.com/channel/UCSfwM5u0Kce6Cce8_S72olg
