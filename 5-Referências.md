@@ -16,3 +16,5 @@ https://www.reactnativeschool.com/build-and-validate-forms-with-formik-and-yup/f
 
 
 https://www.youtube.com/channel/UCSfwM5u0Kce6Cce8_S72olg
+
+https://www.youtube.com/channel/UCrdgeUeCll2QKmqmihIgKBQ
